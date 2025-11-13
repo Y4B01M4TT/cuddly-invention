@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+  <!-- Ultimate Game Stash file -->
+  <!-- For updates, see: https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ -->
+
+  <base href="https://cdn.jsdelivr.net/gh/bubbls/UGS-Assets@main/drift-hunters/">
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, user-scalable=no">
+  <title>Google</title>
+  <meta name="description" content="Drift Hunters is an online 3D car drifting game. Race on multiple challenging racetracks and customize your cars.">
+  <meta name="robots" content="noindex, nofollow">
+
+  <!-- Optional cloaking script -->
+  <script src="/cloak.js"></script>
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #000;
+    }
+
+    .webgl-content, 
+    #gameContainer, 
+    canvas {
+      width: 100% !important;
+      height: 100% !important;
+      margin: 0;
+      padding: 0;
+      border: 0;
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+
+    .webgl-content .logo,
+    .webgl-content .progress {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    .webgl-content .logo {
+      background: url("progressLogo.Light.png") no-repeat center/contain;
+      width: 354px;
+      height: 130px;
+    }
+
+    .webgl-content .progress {
+      height: 18px;
+      width: 141px;
+      margin-top: 90px;
+    }
+
+    .webgl-content .progress .empty {
+      background: url("progressEmpty.Light.png") no-repeat right/cover;
+      width: 100%;
+      height: 100%;
+    }
+
+    .webgl-content .progress .full {
+      background: url("progressFull.Light.png") no-repeat left/cover;
+      width: 0%;
+      height: 100%;
+    }
+
+    .webgl-content .footer {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      height: 38px;
+      line-height: 38px;
+      text-align: center;
+      font-family: Helvetica, Verdana, Arial, sans-serif;
+      font-size: 18px;
+      color: #ccc;
+    }
+
+    .footer .fullscreen {
+      background: url("fullscreen.png") center/contain no-repeat;
+      width: 38px;
+      height: 38px;
+      cursor: pointer;
+      display: inline-block;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="webgl-content">
+    <div id="gameContainer"></div>
+  </div>
+
+  <script src="UnityLoader2019.js"></script>
+  <script>
+    var gameInstance = UnityLoader.instantiate("gameContainer", "dh.json");
+
+    function UnityProgress(gameInstance, progress) {
+      // You can add custom progress logic here if needed
+    }
+  </script>
+</body>
+</html>
